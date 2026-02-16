@@ -1,0 +1,1 @@
+export default function CompliancePage() { return (<div className="space-y-4"><h1 className="text-4xl font-serif font-bold text-ash">Compliance</h1><p className="text-muted-foreground text-lg">Section 8 and HUD compliance tracking.</p></div>); }
