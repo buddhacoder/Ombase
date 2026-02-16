@@ -1,0 +1,1 @@
+export default function FinancialsPage() { return (<div className="space-y-4"><h1 className="text-4xl font-serif font-bold text-ash">Financials</h1><p className="text-muted-foreground text-lg">Detailed financial analytics and reports.</p></div>); }

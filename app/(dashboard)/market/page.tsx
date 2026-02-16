@@ -1,0 +1,1 @@
+export default function MarketPage() { return (<div className="space-y-4"><h1 className="text-4xl font-serif font-bold text-ash">Market</h1><p className="text-muted-foreground text-lg">Real-time market data and indicators for smarter investing.</p></div>); }

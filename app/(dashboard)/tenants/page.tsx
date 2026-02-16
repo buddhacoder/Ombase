@@ -1,0 +1,1 @@
+export default function TenantsPage() { return (<div className="space-y-4"><h1 className="text-4xl font-serif font-bold text-ash">Tenants</h1><p className="text-muted-foreground text-lg">Manage your tenants here.</p></div>); }

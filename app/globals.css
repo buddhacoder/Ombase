@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-geist-mono);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-gold: #C7A55A;
+  --color-gold-antique: #A88A4A;
+  --color-charcoal: #2B2B2A;
+  --color-graphite: #3A3A39;
+  --color-stone: #5A5A58;
+  --color-ash: #E3E1DC;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+
+  --shadow-card: 0 6px 18px rgba(0,0,0,0.35);
+  --shadow-hover: 0 10px 28px rgba(0,0,0,0.45);
+}
+
+:root {
+  --background: #F4F2EE;
+  --foreground: #2B2B2A;
+
+  --card: #FFFFFF;
+  --card-foreground: #2B2B2A;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #2B2B2A;
+
+  --primary: #2B2B2A;
+  --primary-foreground: #C7A55A;
+
+  --secondary: #E3E1DC;
+  --secondary-foreground: #2B2B2A;
+
+  --muted: #E3E1DC;
+  --muted-foreground: #5A5A58;
+
+  --accent: #C7A55A;
+  --accent-foreground: #F4F2EE;
+
+  --destructive: #B04A4A;
+  --destructive-foreground: #F4F2EE;
+
+  --border: #D6D3CD;
+  --input: #D6D3CD;
+  --ring: #C7A55A;
+
+  --radius: 6px;
+}
+
+.dark {
+  --background: #2B2B2A;
+  --foreground: #E3E1DC;
+
+  --card: #3A3A39;
+  --card-foreground: #E3E1DC;
+
+  --popover: #3A3A39;
+  --popover-foreground: #E3E1DC;
+
+  --primary: #C7A55A;
+  --primary-foreground: #2B2B2A;
+
+  --secondary: #3A3A39;
+  --secondary-foreground: #E3E1DC;
+
+  --muted: #3A3A39;
+  --muted-foreground: #5A5A58;
+
+  --accent: #C7A55A;
+  --accent-foreground: #2B2B2A;
+
+  --destructive: #B04A4A;
+  --destructive-foreground: #E3E1DC;
+
+  --border: rgba(90, 90, 88, 0.4);
+  --input: #3A3A39;
+  --ring: #C7A55A;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(90deg, #A88A4A 0%, #C7A55A 50%, #E0C37A 100%);
+}
